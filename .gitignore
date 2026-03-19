@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.agent/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
